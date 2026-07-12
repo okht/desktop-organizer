@@ -1,0 +1,4 @@
+interface:
+  display_name: "Desktop Organizer"
+  short_description: "Safely organize Windows folders"
+  default_prompt: "Use $desktop-organizer to scan my Desktop, show a safe dry-run organization plan, and wait for confirmation before moving anything."
