@@ -4,16 +4,16 @@
 
 ### *移动之前，先看清每一步。*
 
-[![许可证：MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../../LICENSE)
-[![PowerShell 5.1+](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?logo=powershell&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
-[![Windows](https://img.shields.io/badge/Windows-ready-0078D4?logo=windows&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
-[![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-22C55E)](https://agentskills.io)
-[![Stars](https://img.shields.io/github/stars/okht/desktop-organizer?style=social)](https://github.com/okht/desktop-organizer/stargazers)
+[![许可证：MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE)
+[![PowerShell 5.1+](https://img.shields.io/badge/PowerShell-5.1%2B-7C3AED?logo=powershell&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
+[![Windows](https://img.shields.io/badge/Windows-ready-0EA5E9?logo=windows&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
+[![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io)
+[![Stars](https://img.shields.io/github/stars/okht/desktop-organizer?style=social)](https://github.com/okht/desktop-organizer)
 
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-111111)](../../skills/desktop-organizer)
-[![优先干跑](https://img.shields.io/badge/Dry--run-first-2563EB)](#-安全设计)
-[![绝不删除](https://img.shields.io/badge/Deletes-never-16A34A)](#-安全设计)
-[![冲突安全](https://img.shields.io/badge/Conflicts-stop%20before%20moves-F59E0B)](#-安全设计)
+[![优先干跑](https://img.shields.io/badge/Dry--run-first-A855F7)](#-安全设计)
+[![绝不删除](https://img.shields.io/badge/Deletes-never-0D9488)](#-安全设计)
+[![冲突安全](https://img.shields.io/badge/Conflicts-stop%20before%20moves-EF4444)](#-安全设计)
 
 <br>
 
@@ -217,7 +217,7 @@ desktop-organizer/
 
 ---
 
-## ⚠️ 注意事项
+## 📌 注意事项
 
 - 建议使用 Windows PowerShell 5.1 或更高版本。
 - 脚本只分类顶层项目；普通文件夹内部的内容不会被重新整理。

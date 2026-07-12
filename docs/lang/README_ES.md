@@ -4,16 +4,16 @@
 
 ### *Revisa cada movimiento antes de mover nada.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../../LICENSE)
-[![PowerShell 5.1+](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?logo=powershell&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
-[![Windows](https://img.shields.io/badge/Windows-ready-0078D4?logo=windows&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
-[![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-22C55E)](https://agentskills.io)
-[![Stars](https://img.shields.io/github/stars/okht/desktop-organizer?style=social)](https://github.com/okht/desktop-organizer/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE)
+[![PowerShell 5.1+](https://img.shields.io/badge/PowerShell-5.1%2B-7C3AED?logo=powershell&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
+[![Windows](https://img.shields.io/badge/Windows-ready-0EA5E9?logo=windows&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
+[![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io)
+[![Stars](https://img.shields.io/github/stars/okht/desktop-organizer?style=social)](https://github.com/okht/desktop-organizer)
 
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-111111)](../../skills/desktop-organizer)
-[![Dry-run First](https://img.shields.io/badge/Dry--run-first-2563EB)](#-seguridad-por-diseño)
-[![No Deletes](https://img.shields.io/badge/Deletes-never-16A34A)](#-seguridad-por-diseño)
-[![Conflict Safe](https://img.shields.io/badge/Conflicts-stop%20before%20moves-F59E0B)](#-seguridad-por-diseño)
+[![Dry-run First](https://img.shields.io/badge/Dry--run-first-A855F7)](#-seguridad-por-diseño)
+[![No Deletes](https://img.shields.io/badge/Deletes-never-0D9488)](#-seguridad-por-diseño)
+[![Conflict Safe](https://img.shields.io/badge/Conflicts-stop%20before%20moves-EF4444)](#-seguridad-por-diseño)
 
 <br>
 
@@ -217,7 +217,7 @@ La skill sigue la convención de carpetas de [AgentSkills](https://agentskills.i
 
 ---
 
-## ⚠️ Notas
+## 📌 Notas
 
 - Se recomienda Windows PowerShell 5.1 o una versión posterior.
 - El script clasifica únicamente los elementos del nivel superior; el contenido de las carpetas comunes permanece intacto.

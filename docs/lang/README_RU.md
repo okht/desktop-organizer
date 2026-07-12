@@ -4,16 +4,16 @@
 
 ### *Просматривайте каждое перемещение до того, как что-либо будет перемещено.*
 
-[![Лицензия: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../../LICENSE)
-[![PowerShell 5.1+](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?logo=powershell&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
-[![Windows](https://img.shields.io/badge/Windows-ready-0078D4?logo=windows&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
-[![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-22C55E)](https://agentskills.io)
-[![Stars](https://img.shields.io/github/stars/okht/desktop-organizer?style=social)](https://github.com/okht/desktop-organizer/stargazers)
+[![Лицензия: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE)
+[![PowerShell 5.1+](https://img.shields.io/badge/PowerShell-5.1%2B-7C3AED?logo=powershell&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
+[![Windows](https://img.shields.io/badge/Windows-ready-0EA5E9?logo=windows&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
+[![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io)
+[![Stars](https://img.shields.io/github/stars/okht/desktop-organizer?style=social)](https://github.com/okht/desktop-organizer)
 
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-111111)](../../skills/desktop-organizer)
-[![Сначала Dry-run](https://img.shields.io/badge/Dry--run-first-2563EB)](#-безопасность-по-умолчанию)
-[![Без удаления](https://img.shields.io/badge/Deletes-never-16A34A)](#-безопасность-по-умолчанию)
-[![Защита от конфликтов](https://img.shields.io/badge/Conflicts-stop%20before%20moves-F59E0B)](#-безопасность-по-умолчанию)
+[![Сначала Dry-run](https://img.shields.io/badge/Dry--run-first-A855F7)](#-безопасность-по-умолчанию)
+[![Без удаления](https://img.shields.io/badge/Deletes-never-0D9488)](#-безопасность-по-умолчанию)
+[![Защита от конфликтов](https://img.shields.io/badge/Conflicts-stop%20before%20moves-EF4444)](#-безопасность-по-умолчанию)
 
 <br>
 
@@ -217,7 +217,7 @@ Skill следует соглашению о структуре папок [Agen
 
 ---
 
-## ⚠️ Примечания
+## 📌 Примечания
 
 - Рекомендуется Windows PowerShell 5.1 или новее.
 - Скрипт классифицирует только элементы верхнего уровня и не реорганизует содержимое обычных папок.
