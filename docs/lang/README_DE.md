@@ -217,7 +217,7 @@ Der Skill folgt der Ordnerkonvention von [AgentSkills](https://agentskills.io) u
 
 ---
 
-## ⚠️ Hinweise
+## 📌 Hinweise
 
 - Windows PowerShell 5.1 oder neuer wird empfohlen.
 - Das Skript klassifiziert ausschließlich Elemente der obersten Ebene; die Inhalte gewöhnlicher Ordner werden nicht neu organisiert.

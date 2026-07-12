@@ -217,7 +217,7 @@ La skill sigue la convención de carpetas de [AgentSkills](https://agentskills.i
 
 ---
 
-## ⚠️ Notas
+## 📌 Notas
 
 - Se recomienda Windows PowerShell 5.1 o una versión posterior.
 - El script clasifica únicamente los elementos del nivel superior; el contenido de las carpetas comunes permanece intacto.

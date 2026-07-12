@@ -217,7 +217,7 @@ Skill은 [AgentSkills](https://agentskills.io) 폴더 규칙을 따르며 `agent
 
 ---
 
-## ⚠️ 참고 사항
+## 📌 참고 사항
 
 - Windows PowerShell 5.1 이상을 권장합니다.
 - 스크립트는 최상위 항목만 분류하며 일반 폴더의 내부 내용은 재정리하지 않습니다.

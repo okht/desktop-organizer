@@ -217,7 +217,7 @@ The skill follows the [AgentSkills](https://agentskills.io) folder convention an
 
 ---
 
-## ⚠️ Notes
+## 📌 Notes
 
 - Windows PowerShell 5.1 or newer is recommended.
 - The script classifies top-level items only; it does not reorganize the contents of ordinary folders.

@@ -217,7 +217,7 @@ A skill segue a convenção de pastas do [AgentSkills](https://agentskills.io) e
 
 ---
 
-## ⚠️ Observações
+## 📌 Observações
 
 - Recomenda-se o Windows PowerShell 5.1 ou uma versão mais recente.
 - O script classifica somente itens do nível superior; o conteúdo das pastas comuns permanece intacto.
