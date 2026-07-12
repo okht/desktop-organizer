@@ -35,6 +35,8 @@
 
 [✨ Highlights](#-highlights) · [⚡ Install](#-install) · [🚀 Usage](#-usage) · [🎬 Demo](#-demo) · [🛡 Safety](#-safety-by-design) · [🧭 Classification](#-how-classification-works) · [📂 Structure](#-project-structure)
 
+[**中文**](docs/lang/README_ZH.md) · [**Español**](docs/lang/README_ES.md) · [**Deutsch**](docs/lang/README_DE.md) · [**日本語**](docs/lang/README_JA.md) · [**Русский**](docs/lang/README_RU.md) · [**Português**](docs/lang/README_PT.md) · [**한국어**](docs/lang/README_KO.md)
+
 </div>
 
 ---
