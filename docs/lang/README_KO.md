@@ -4,16 +4,16 @@
 
 ### *무언가 이동되기 전에 모든 이동을 확인하세요.*
 
-[![라이선스: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../../LICENSE)
-[![PowerShell 5.1+](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?logo=powershell&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
-[![Windows](https://img.shields.io/badge/Windows-ready-0078D4?logo=windows&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
-[![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-22C55E)](https://agentskills.io)
-[![Stars](https://img.shields.io/github/stars/okht/desktop-organizer?style=social)](https://github.com/okht/desktop-organizer/stargazers)
+[![라이선스: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE)
+[![PowerShell 5.1+](https://img.shields.io/badge/PowerShell-5.1%2B-7C3AED?logo=powershell&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
+[![Windows](https://img.shields.io/badge/Windows-ready-0EA5E9?logo=windows&logoColor=white)](../../skills/desktop-organizer/scripts/desktop-organizer.ps1)
+[![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-65A30D)](https://agentskills.io)
+[![Stars](https://img.shields.io/github/stars/okht/desktop-organizer?style=social)](https://github.com/okht/desktop-organizer)
 
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-111111)](../../skills/desktop-organizer)
-[![Dry-run 우선](https://img.shields.io/badge/Dry--run-first-2563EB)](#-처음부터-안전하게-설계)
-[![삭제 없음](https://img.shields.io/badge/Deletes-never-16A34A)](#-처음부터-안전하게-설계)
-[![충돌 안전](https://img.shields.io/badge/Conflicts-stop%20before%20moves-F59E0B)](#-처음부터-안전하게-설계)
+[![Dry-run 우선](https://img.shields.io/badge/Dry--run-first-A855F7)](#-처음부터-안전하게-설계)
+[![삭제 없음](https://img.shields.io/badge/Deletes-never-0D9488)](#-처음부터-안전하게-설계)
+[![충돌 안전](https://img.shields.io/badge/Conflicts-stop%20before%20moves-EF4444)](#-처음부터-안전하게-설계)
 
 <br>
 
